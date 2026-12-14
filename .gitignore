@@ -1,0 +1,6 @@
+courses
+tests
+*.o
+*.exe
+result.txt
+.vscode/
