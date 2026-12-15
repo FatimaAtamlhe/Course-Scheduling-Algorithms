@@ -4,6 +4,7 @@
 
 - Fatima Atamlhe
 - Ahrar Assleh
+- Elanit Warsulkar
 
 ## Project Description
 
